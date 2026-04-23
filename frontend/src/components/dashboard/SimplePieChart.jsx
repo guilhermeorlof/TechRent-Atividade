@@ -1,6 +1,11 @@
 "use client";
 
-export function SimplePieChart({ data, colors = ["hsl(221, 83%, 53%)", "hsl(190, 95%, 36%)", "hsl(262, 83%, 58%)", "hsl(31, 95%, 56%)"] }) {
+export function SimplePieChart({ data, colors = [
+  "hsl(169, 100%, 41%)", // verde
+  "hsl(0, 0%, 100%)",// cinza claro
+  "hsl(262, 83%, 58%)",// roxo
+  "hsl(168, 100%, 31%)"// verde escuro
+] }) {
   if (!data || data.length === 0) {
     return <div className="text-sm text-muted-foreground text-center py-8">Nenhum dado disponível</div>;
   }

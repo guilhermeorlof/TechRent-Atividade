@@ -31,7 +31,7 @@ export function AppSidebar() {
   const primaryAction = getPrimaryAction(role);
 
 	return (
-        <Sidebar collapsible="icon" variant="floating" className="page-enter">
+        <Sidebar  collapsible="icon" variant="floating" className="page-enter">
             <SidebarHeader className="p-3">
 				<SidebarMenuButton asChild tooltip="Voltar para o painel" className="h-12 rounded-2xl bg-transparent shadow-none hover:bg-sidebar-accent/60 group-data-[collapsible=icon]:bg-transparent group-data-[collapsible=icon]:shadow-none">
 					<Link href={roleHome} className="flex min-w-0 items-center gap-3 group-data-[collapsible=icon]:justify-center">
