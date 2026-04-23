@@ -71,7 +71,7 @@ export default function LoginPage() {
 
           {/* Badge */}
           <div className="inline-flex items-center gap-2.5 rounded-[3px] border border-[rgba(0,210,170,0.22)] bg-[rgba(0,210,170,0.05)] px-3.5 py-1.5">
-            <Logo className="h-4 w-auto opacity-80" />
+            <Logo className="h-4 w-auto opacity-80"  />
             <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#00d2aa]">
               Operação centralizada
             </span>
